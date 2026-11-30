@@ -1,7 +1,6 @@
 <?php
 
 use MediaWiki\Linker\LinkTarget;
-use MediaWiki\MediaWikiServices;
 use MediaWiki\Revision\RevisionRecord;
 use MediaWiki\User\UserIdentity;
 
@@ -195,30 +194,26 @@ class WatchAnalyticsHooks {
 	}
 
 	/**
-	 * Register magic-word variable ID to hide page score from select pages.
+	 * Register magic word (behavior switch) ID to hide page score from select pages.
 	 *
-	 * @see FIXME (include link to hook documentation)
+	 * @see https://www.mediawiki.org/wiki/Manual:Hooks/GetDoubleUnderscoreIDs
 	 *
-	 * @param array &$magicWordVariableIDs array of names of magic words
+	 * @param array &$doubleUnderscoreIDs array of names of magic words
 	 */
-	public static function onGetMagicVariableIDs( &$magicWordVariableIDs ) {
-		$magicWordVariableIDs[] = 'MAG_NOPAGESCORE';
+	public static function onGetDoubleUnderscoreIDs( &$doubleUnderscoreIDs ) {
+		$doubleUnderscoreIDs[] = 'nopagescore';
 	}
 
 	/**
-	 * Set values in the page_props table based on the presence of the
-	 * 'NOPAGESCORE' magic word in a page
+	 * Handle the presence of the 'NOPAGESCORE' magic word in a page.
 	 *
-	 * @see FIXME (include link to hook documentation)
+	 * @see https://www.mediawiki.org/wiki/Manual:Hooks/OutputPageParserOutput
 	 *
-	 * @param Parser &$parser reference to MediaWiki parser.
-	 * @param string &$text FIXME html/wikitext? of output page before complete
+	 * @param OutputPage $out
+	 * @param ParserOutput $parserOutput
 	 */
-	public static function handleMagicWords( &$parser, &$text ) {
-		$factory = MediaWikiServices::getInstance()->getMagicWordFactory();
-		$magicWord = $factory->get( 'MAG_NOPAGESCORE' );
-
-		if ( $magicWord->matchAndRemove( $text ) ) {
+	public static function handleMagicWords( OutputPage $out, ParserOutput $parserOutput ) {
+		if ( $parserOutput->getPageProperty( 'nopagescore' ) !== null ) {
 			PageScore::noPageScore();
 		}
 	}

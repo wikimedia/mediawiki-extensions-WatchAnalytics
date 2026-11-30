@@ -8,5 +8,5 @@ $magicWords['en'] = [
 		0, // zero means case-insensitive, 1 means case sensitive
 		'underwatched_categories'
 	],
-	'MAG_NOPAGESCORE' => [ 0, '__NOPAGESCORE__' ],
+	'nopagescore' => [ 0, '__NOPAGESCORE__' ],
 ];

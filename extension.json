@@ -164,12 +164,8 @@
 		"PageSaveComplete": [
 			"WatchAnalyticsHooks::onPageSaveComplete"
 		],
-		"GetMagicVariableIDs": [
-			"WatchAnalyticsHooks::onGetMagicVariableIDs"
-		],
-		"ParserAfterTidy": [
-			"WatchAnalyticsHooks::handleMagicWords"
-		],
+		"GetDoubleUnderscoreIDs": "WatchAnalyticsHooks::onGetDoubleUnderscoreIDs",
+		"OutputPageParserOutput": "WatchAnalyticsHooks::handleMagicWords",
 		"LoadExtensionSchemaUpdates": [
 			"WatchAnalyticsUpdaterHooks::addSchemaUpdates"
 		]
