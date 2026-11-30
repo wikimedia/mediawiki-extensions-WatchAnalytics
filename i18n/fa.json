@@ -139,7 +139,7 @@
 	"pendingreviews-accept-change": "علامت‌گذاری به‌عنوان بازبینی‌شده",
 	"pendingreviews-clear-page-notification": "صفحهٔ «$1» به‌عنوان بازبینی‌شده علامت خورد. بازگشت به $2",
 	"pendingreviews-log-approved": "$1 یک نسخه را تأیید کرد",
-	"pendingreviews-log-unapproved": "$1 تمام تأییدهای نسخه‌ها را حذف کرد",
+	"pendingreviews-log-unapproved": "$1 همهٔ تأییدهای نسخه‌ها را حذف کرد",
 	"pendingreviews-log-delete": "$1 این صفحه را با این توضیح حذف کرد: $2",
 	"pendingreviews-log-restore": "$1 این صفحه را احیا کرد",
 	"pendingreviews-log-import-upload": "$1 این پرونده را بارگذاری کرد",
