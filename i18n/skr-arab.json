@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"watchanalytics-view": "نظارہ:",
@@ -10,11 +11,13 @@
 	"pendingreviews-current": "موجودہ",
 	"watchanalytics-special-header-user": "ورتݨ آلا",
 	"watchanalytics-special-header-page-title": "ورقہ",
+	"watchanalytics-user-group-filter-label": "ورتکار گروہ دے مطابق فلٹر کرو:",
 	"watchanalytics-view-page-stats": "ورقہ شماریات",
 	"watchanalytics-special-header-timestamp": "تریخ/ویلا",
 	"watchanalytics-special-header-num-pages": "# ورقے",
 	"watchanalytics-pendingreviews-prev-revisions": "پچھلا",
 	"watchanalytics-pendingreviews-next-revisions": "اڳلا",
+	"watchanalytics-pagestats-chart-header": "وخت دے نال جائزہ کاراں دی تعداد",
 	"watchanalytics-reviews-seechanges-title": "تبدیلیاں ݙیکھو",
 	"pendingreviews-watch-suggestion-watchlink": "پارھا ݙیوو"
 }
